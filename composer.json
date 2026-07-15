@@ -1,0 +1,22 @@
+{
+    "name": "nanobananapro/nanobananapro",
+    "description": "Free AI image generator powered by Google Gemini 3 Pro Image",
+    "type": "library",
+    "homepage": "https://nanobananaproai.pro/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ethan",
+            "email": "qiaoc7685@outlook.com",
+            "homepage": "https://nanobananaproai.pro/"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "NanoBananaPro\\": "src/"
+        }
+    }
+}
